@@ -3,33 +3,37 @@ import { Link } from "react-router-dom";
 
 const experiences = [
   {
-    title: "Blockchain Research Intern",
-    company: "Delhi Technological University (Under Prof. Rahul Thakur)",
-    duration: "Oct. 2024 - Dec. 2024",
-    description: `<p className="mt-2">Conducted research on deepfake detection and prevention using blockchain and machine learning. Co-authored a research paper titled "HyperSwin: Preventing Deepfake Proliferation with Swin-Efficient Fusion in a Hyperledger Ecosystem". Developed a secure, decentralized system using Hyperledger Fabric to track video authenticity and ensuring verifiable tamper-proof results. Reduced processing time upto 90-99% by bypassing redundant video checks, enabling faster deepfake detection.</p>`,
-    website: "https://scholar.google.com/citations?user=e51fOvMAAAAJ&hl=en&oi=ao",
+    title: "Audio Forensics & ML Explainability",
+    company: "South East Technological University",
+    duration: "May 2025 - Jun. 2025",
+    description: `<ul className="mt-2 list-disc pl-5">
+      <li>Conducted research on audio-based <b>deepfake detection</b> and <b>speaker identification</b>, analyzing the role of <b>voiced vs unvoiced</b> segments with <b>5 diverse ML models</b> across <b>4 audio augmentations</b>.</li>
+      <li>Evaluated performance against <b>13 distinct speech-based attacks</b>, achieving up to <b>15-20% improvement in F1-score</b> through robust preprocessing and model diversity.</li>
+      <li>Applied <b>XAI techniques</b> like SHAP and LIME to interpret model decisions and identify key <b>acoustic features</b> influencing detection and verification outcomes.</li>
+    </ul>`,
+    website: "",
   },
   {
-    title: "Full-Stack Web Developer",
-    company: "Delhi Police",
-    duration: "May 2024 - Jul. 2024",
-    description: `<p className="mt-2">Created a comprehensive web and mobile application <a href="https://www.delhicop.in" target="_blank"><b>DelhiCOP</b></a> to enable efficient tracking and report daily crimes, <b>enhancing operational efficiency</b>. Architected and implemented a modular backend using <b>Node.js</b>, <b>Express</b>, and <b>MongoDB</b>, and built a full-stack interface with <b>React</b>, improving <b>scalability</b> and <b>maintainability</b>.</p>`,
-    website: "https://www.delhicop.in",
+    title: "Deep Learning Researcher",
+    company: "Alstom",
+    duration: "Jun. 2024 - Jul. 2024",
+    description: `<ul className="mt-2 list-disc pl-5">
+      <li>Designed a solution combining <b>language models</b> and <b>image localization</b> technologies, achieving <b>95% text accuracy</b> and <b>90% formula accuracy</b> on a 10,000+ page dataset.</li>
+      <li>Built a robust <b>API pipeline</b> using <b>LangChain</b> for seamless integration with <b>GPT APIs</b>, enabling query processing and model interaction with around <b>1.5s response time</b>.</li>
+      <li>Improved extraction accuracy by <b>10%</b> over existing methods, validated on diverse datasets using <b>precision, recall</b>, and <b>F1-score metrics</b>.</li>
+    </ul>`,
+    website: "",
   },
   {
-    title: "Full-Stack Web Developer",
-    company: "Skillop",
-    duration: "Dec. 2023 - Jul. 2024",
-    description: `<p className="mt-2">Led a team of six to design and implement a dynamic dashboard, streamlining data visualization and enhancing user interaction. Contributed to building a <b>responsive, scalable</b> platform using <b>React, RESTful APIs, Tailwind CSS</b>, and <b>MongoDB</b>, ensuring robust frontend and backend integration.</p>`,
-    website: "https://skillop.in",
-  },
-  // {
-  //   title: "UI/UX Designer",
-  //   company: "BigWig Media",
-  //   duration: "Jan. 2024",
-  //   description: `<p className="mt-2">Revamped website flows, and added user friendly functionalities. Coordinated sessions to work through functionality, site architecture, and user flow requirements.</p>`,
-  //   website: "",
-  // }
+    title: "Machine Learning Engineer",
+    company: "Delhi Police - Constable On Patrol",
+    duration: "Mar. 2024 - May 2024",
+    description: `<ul className="mt-2 list-disc pl-5">
+      <li>Engineered and implemented a <b>crime detection model</b> for the <b>COP (Constable on Patrol)</b> service using advanced computer vision techniques such as <b>LRCN, Conv-LSTM</b>, and <b>Vision Transformer</b>, achieving an accuracy of <b>92%</b>.</li>
+      <li>Analyzed <b>more than 10,000 crime records</b> to find patterns that improved how resources were allocated by <b>20%</b>.</li>
+    </ul>`,
+    website: "",
+  }
 ];
 
 const ExperienceSection = () => {
